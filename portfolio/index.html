@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vaishali Kamble | Software Engineer Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg: #050505;
+            --card-bg: #111111;
+            --text-main: #ffffff;
+            --text-dim: #a1a1aa;
+            --accent: #60a5fa;
+            --border: #27272a;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { background-color: var(--bg); color: var(--text-main); font-family: 'Inter', sans-serif; line-height: 1.6; }
+
+        nav {
+            display: flex; justify-content: space-between; align-items: center;
+            padding: 1.5rem 8%; position: sticky; top: 0; background: rgba(5, 5, 5, 0.8);
+            backdrop-filter: blur(12px); z-index: 1000; border-bottom: 1px solid var(--border);
+        }
+      
+
+
+        .logo { font-weight: 700; font-size: 1.1rem; letter-spacing: -0.5px; }
+        .nav-links { display: flex; gap: 2rem; list-style: none; }
+        .nav-links a { color: var(--text-dim); text-decoration: none; font-size: 0.9rem; transition: 0.3s; }
+        .nav-links a:hover { color: var(--accent); }
+
+        .hero {
+            padding: 100px 8% 60px; text-align: left;
+            max-width: 900px;
+        }
+.profile-img {
+    width: 450px;
+    height: 450px;
+    border-radius: 70%;
+    object-fit:fill;
+    border: 3px solid var(--accent);
+    position: absolute;
+    top: 160px;        /* adjust if needed */
+    right: 8%;
+}
+
+      
+
+        .hero h1 { font-size: clamp(2.5rem, 6vw, 4rem); line-height: 1.1; margin-bottom: 20px; }
+        .hero h1 span { color: var(--accent); }
+        .hero p { color: var(--text-dim); font-size: 1.2rem; max-width: 650px; margin-bottom: 30px; }
+
+        .contact-pills { display: flex; gap: 10px; flex-wrap: wrap; }
+        .pill { 
+            padding: 8px 16px; background: var(--card-bg); border: 1px solid var(--border);
+            border-radius: 100px; color: var(--text-main); text-decoration: none; font-size: 0.85rem;
+            transition: 0.3s;
+        }
+        .pill:hover { border-color: var(--accent); background: #1e293b; }
+
+        .section-title { padding: 40px 8% 20px; color: var(--text-dim); text-transform: uppercase; font-size: 0.8rem; letter-spacing: 2px; }
+
+        .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; padding: 0 8% 80px; }
+        
+        .card { 
+            background: var(--card-bg); border: 1px solid var(--border); border-radius: 20px;
+            padding: 1.5rem; transition: 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            display: flex; flex-direction: column; justify-content: space-between;
+        }
+        .card:hover { transform: translateY(-5px); border-color: #3f3f46; background: #161616; }
+
+        .card.featured { grid-column: span 2; background: linear-gradient(145deg, #111, #1a1a1a); }
+        .card h3 { margin-bottom: 10px; font-size: 1.25rem; }
+        .card p { color: var(--text-dim); font-size: 0.9rem; margin-bottom: 15px; }
+        .tag { font-size: 0.7rem; background: #27272a; padding: 4px 10px; border-radius: 4px; color: var(--accent); font-weight: 600; margin-right: 5px; }
+
+        .skills-container { display: flex; flex-wrap: wrap; gap: 8px; }
+
+        @media (max-width: 900px) {
+            .grid { grid-template-columns: 1fr; }
+            .card.featured { grid-column: span 1; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">VK<b>.</b></div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#technical-skills">Skills</a></li>
+    <li><a href="#education">Education</a></li>
+    <li><a href="#achievements">Achievements</a></li>
+    <li><a href="#professional-skills">Professional Skills</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero">
+        <img src="protfoliophoto.jpeg" alt="Vaishali Kamble" class="profile-img">
+        <h1>Hi, I’m <span>Vaishali Kamble</span></h1>
+        <p>
+        Entry-level Software Developer with hands-on experience in Java, Python, and full-stack web development.
+        Strong problem-solving skills with experience building real-world projects using modern tools and databases.
+        Actively seeking opportunities to contribute to impactful software solutions.
+        </p>
+
+        <div class="contact-pills">
+             <a href="mailto:vaishalikamble1607@gmail.com" class="pill">📧 Email</a>
+            <a href="https://www.linkedin.com/in/vaishali-kamble-5682b5257" class="pill" target="_blank">🔗 LinkedIn</a>
+            <a href="https://github.com/vaishali-2003kamble" class="pill" target="_blank">💻 GitHub</a>
+             <a href="tel:+919322133027" class="pill">📞 Call</a>
+            <a href="https://drive.google.com/file/d/1GzulasCTvRsi3YK5MdJbtQXBAMZc1TOQ/view?usp=sharing" class="pill" target="_blank">📄 Resume</a>
+        </div>
+    </header>
+    <div class="section-title" id="education">Education</div>
+<section class="grid">
+    <div class="card">
+        <h3>B.Tech – Computer Science & Engineering</h3>
+        <p>DKTE Society’s Textile & Engineering Institute, Ichalkaranji</p>
+        <p>CGPA: 8.19 | 2022–2026</p>
+    </div>
+
+    <div class="card">
+        <h3>HSC</h3>
+        <p>Atharw Sanglikar Vidyalya and Junior College, Gugwad, Maharashtra</p>
+        <p>Percentage: 85% | 2020–2021</p>
+    </div>
+
+    <div class="card">
+        <h3>SSC</h3>
+        <p>Umarani High School, Umarani, Maharashtra</p>
+        <p>Percentage: 69.60% | 2018–2019</p>
+    </div>
+</section>
+
+    <!-- Projects Section -->
+    <div class="section-title" id="projects">Selected Projects</div>
+    <section class="grid">
+        <div class="card featured">
+            <span class="tag">IoT • Java • .NET • MS SQL • Firebase</span>
+            <h3>Smart PUC System (IoT-Based Vehicle Emission Monitoring)</h3>
+            <p>
+                Designed an IoT-based vehicle emission monitoring system capable of tracking real-time data from 10+ vehicles simultaneously.
+                Implemented backend processing to analyze sensor data within 2–3 seconds, improving response accuracy.
+                Integrated Firebase for real-time cloud synchronization of 100+ records and mobile accessibility.
+                Planned a scalable system architecture to support seamless integration of additional IoT devices.
+            </p>
+            <p class="status">Under Development</p>
+        </div>
+
+        <div class="card">
+            <span class="tag">HTML • CSS • JavaScript • PHP • MySQL</span>
+            <h3>Charity Donations Platform</h3>
+            <p>
+                Designed and developed a web-based charity donations management system.
+                Implemented secure user authentication and optimized database workflows, resulting in a 60% reduction in manual record-keeping and improved data accuracy.
+            </p>
+        </div>
+
+        <div class="card">
+            <span class="tag">Java • JDBC • OOP • Console Application</span>
+            <h3>Pizza Shop Management System</h3>
+            <p>
+                Developed a menu-driven Java console application for a pizza shop,
+                supporting customer registration, login, and admin access.
+                Implemented role-based menus, database connectivity using JDBC,
+                and DAO design pattern to manage users and orders, improving order processing efficiency by 40%.
+            </p>
+        </div>
+
+        <div class="card">
+            <span class="tag">C++ • OOP • Data Structures</span>
+            <h3>Room Allotment System</h3>
+            <p>
+                Developed a menu-driven console-based room allotment system using C++.
+                Implemented room addition, booking, release, and status tracking using object-oriented programming and data structures such as maps and sets.
+                Improved allocation accuracy and prevented invalid bookings through strong input validation and logical checks.
+            </p>
+        </div>
+    </section>
+
+   <div class="section-title" id="technical-skills">Technical Skills</div>
+<section class="grid">
+    <div class="card">
+        <h3>Programming Languages</h3>
+        <p>C, C++, Java, Python</p>
+    </div>
+
+    <div class="card">
+        <h3>Web Technologies</h3>
+        <p>HTML, CSS, JavaScript, ReactJS</p>
+    </div>
+
+    <div class="card">
+        <h3>Frameworks & APIs</h3>
+        <p>FastAPI, REST API, Swagger, Thunder</p>
+    </div>
+
+    <div class="card">
+        <h3>Databases</h3>
+        <p>MySQL, MongoDB, Oracle, MS SQL</p>
+    </div>
+
+    <div class="card">
+        <h3>Tools & IDEs</h3>
+        <p>GitHub, Eclipse, Spring Tool Suite (STS), Visual Studio, PowerBI, Android Studio</p>
+    </div>
+
+    <div class="card">
+        <h3>Configuration Management</h3>
+        <p>Git, version control, code repository management</p>
+    </div>
+
+    <div class="card">
+        <h3>Testing & Debugging</h3>
+        <p>Manual Testing, API Testing, Unit Testing, Debugging</p>
+    </div>
+
+    <div class="card">
+        <h3>SDLC & Deployment</h3>
+        <p>Software Development Life Cycle (SDLC), deployment awareness</p>
+    </div>
+
+    <div class="card">
+        <h3>Core Concepts</h3>
+        <p>DSA, OOP, Computer Networks (CN), DBMS, Operating Systems (OS), Cloud computing fundamentals</p>
+    </div>
+</section>
+
+
+    <!-- Achievements & Certifications -->
+    <div class="section-title" id="achievements">Achievements & Certifications</div>
+    <section class="grid">
+        <div class="card">
+            <h3>Codesphere – Runner-Up</h3>
+            <p>
+                Secured 2nd place among 100+ participants in a competitive coding competition.
+                Cleared the first round consisting of aptitude-based assessment, followed by
+                the second round featuring two problem-solving challenges on HackerRank,
+                demonstrating strong analytical thinking and DSA skills.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Google Cloud</h3>
+            <p>
+                Completed over 75 hours of hands-on training in Google Cloud, gaining practical experience with Kubernetes for container orchestration,
+                Identity and Access Management for secure permissions, and Virtual Private Cloud networking to design, deploy, and manage scalable,
+                secure cloud-based applications.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Oracle Academy</h3>
+            <p>
+                Certified in Database Programming with SQL through Oracle Academy, gaining hands-on experience with core SQL queries
+                including SELECT, INSERT, UPDATE, and DELETE, along with joins, subqueries, and aggregate functions for efficient data retrieval and analysis.
+                Worked on real-world database scenarios and practical exercises.
+            </p>
+        </div>
+    </section>
+
+    <!-- Professional Skills -->
+    <div class="section-title" id="professional-skills">Professional Skills</div>
+    <section class="grid">
+        <div class="card">
+            <p>Clear and effective written and verbal communication for collaborating with team members, clients, and stakeholders.</p>
+        </div>
+
+        <div class="card">
+            <p>Strong ability to work effectively with cross-functional and globally distributed teams.</p>
+        </div>
+
+        <div class="card">
+            <p>Analytical mindset with a problem-solving approach to identify and resolve technical and system challenges.</p>
+        </div>
+
+        <div class="card">
+            <p>Self-motivated, capable of working independently, taking initiative, and managing multiple tasks efficiently.</p>
+        </div>
+
+        <div class="card">
+            <p>Good time management skills with the ability to adapt quickly to new tools and emerging technologies.</p>
+        </div>
+
+        <div class="card">
+            <p>Keen interest in researching and exploring emerging technologies to build solutions aligned with real-world requirements.</p>
+        </div>
+    </section>
+
+    <script>
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+            behavior: 'smooth'
+        });
+    });
+});
+</script>
+
+</body>
+</html>
